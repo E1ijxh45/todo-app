@@ -1,0 +1,129 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 0 16px;
+    background: #f4f4f4;
+}
+
+h1 {
+    text-align: center;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+}
+
+#taskInput {
+    width: 70%;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+#addBtn {
+    padding: 10px 16px;
+    font-size: 16px;
+    background: #2d7ff9;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#addBtn:hover {
+    background: #1a63d1;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    padding: 12px;
+    margin-top: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+li button {
+    background: #e74c3c;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.done {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.done button {
+    text-decoration: none;
+}
+
+#emptyMessage {
+    text-align: center;
+    color: #888;
+}
+
+#filters {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 16px;
+}
+
+#filters button {
+    padding: 8px 14px;
+    font-size: 14px;
+    background: white;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#filters button:hover {
+    background: #e8e8e8;
+}
+
+#filters button.active {
+    background: #2d7ff9;
+    color: white;
+    border-color: #2d7ff9;
+}
+
+#counter {
+    text-align: center;
+    color: #666;
+}
+
+#clearBtn {
+    display: block;
+    margin: 0 auto;
+    padding: 8px 14px;
+    font-size: 14px;
+    background: transparent;
+    color: #e74c3c;
+    border: 1px solid #e74c3c;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#clearBtn:hover {
+    background: #e74c3c;
+    color: white;
+}
